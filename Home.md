@@ -1,0 +1,2 @@
+Welcome to the learnspring wiki!
+The goal of this wiki is not yet determined but it looks like a good place to put down ideas and findings as they happen.  To the idea is to utilize as many [Spring projects](http://spring.io/projects) as possible to achieve some desire result.
