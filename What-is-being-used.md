@@ -1,0 +1,10 @@
+### Version Control System (VCS)
+[Git](https://git-scm.com/) - Why not use the same vcs that GitHub uses which is where the code is being stored (duh)
+### Code editor:
+[Atom](https://atom.io/) - Atom was made by the makers of GitHub which is where the code is being stored (duh)
+### Build Tool:
+[Gradle](https://gradle.org/) - This stock project will hopefully expand onto Android devices and Gradle is the official build tool for Android applications.
+### Spring Projects
+* [Spring Mobile](http://projects.spring.io/spring-mobile/) - This spring project looks like it is a framework that is meant to aide in building responsive websites.  Something like [Bootstrap](http://getbootstrap.com/) or [Foundation](http://foundation.zurb.com/).  While it would make more sense to use Bootstrap or Foundation, the point of using Spring Mobile is stay within the Spring ecosystem as much as possible and familiarize myself with spring.
+* [Spring Social](http://projects.spring.io/spring-social/) - It only makes sense to allow for a user to be able to tell their social media friends of the stock they just found or traded or can't stand so this project looks like it will aide in helping bridge the gap between the program and a Twitter, Facebook, LinkedIn, etc.
+* [Spring Android](http://projects.spring.io/spring-android/) - This project will probably not come into play for a while but hopefully there will be an android development of this stock project.
