@@ -9,4 +9,4 @@
 * [Spring Social](http://projects.spring.io/spring-social/) - It only makes sense to allow for a user to be able to tell their social media friends of the stock they just found or traded or can't stand so this project looks like it will aide in helping bridge the gap between the program and a Twitter, Facebook, LinkedIn, etc.
 * [Spring Android](http://projects.spring.io/spring-android/) - This project will probably not come into play for a while but hopefully there will be an android development of this stock project.
 ### Unit Test Framework
-* [JMockit](http://jmockit.org/index.html) - This framework is very new to me and
+* [JMockit](http://jmockit.org/index.html) - I was told about this framework by a co-worker of mine and when I went to the homepage one of the first things I saw was "out-of-container integration testing for Java EE and Spring-based apps".  When I saw "Spring-based apps" I said to myself "Yup, I'm using this"
