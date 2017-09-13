@@ -15,4 +15,9 @@ You can find the original code [here](https://github.com/creeveshft/matlabfuncti
     end 
 
 1. Creates a function that accepts a symbol, a start date and an end date.  The dates are strings 'dd/mm/yyyy'
-2. datenum returns a serial date number.  That number represents the whole and fractional number of days from a fixed, preset date (January 0, 0000) in the proleptic ISO calendar
+2. **datenum** returns a serial date number.  That number represents the whole and fractional number of days from a fixed, preset date (January 0, 0000) in the proleptic ISO calendar
+3. **datestr** does something with the string _(not yet verified)_
+4. **strcat** looks like it creates a url _(not yet verified)_
+5. **strrep** might take the url and add something to the url _(not yet verified)_
+6. **urlread** makes a call to the url and gets a response _(not yet verified)_
+7. **textscan** takes the response and formats it into some data _(not yet verified)_
