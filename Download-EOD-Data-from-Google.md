@@ -13,3 +13,6 @@ You can find the original code [here](https://github.com/creeveshft/matlabfuncti
         response = urlread(url);
         data = textscan(response,'%s %f %f %f %f %f','delimiter',',','HeaderLines',1);
     end 
+
+1. Creates a function that accepts a symbol, a start date and an end date.  The dates are strings 'dd/mm/yyyy'
+2. datenum returns a serial date number.  That number represents the whole and fractional number of days from a fixed, preset date (January 0, 0000) in the proleptic ISO calendar
