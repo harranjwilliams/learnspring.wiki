@@ -2,6 +2,8 @@
 [Git](https://git-scm.com/) - Why not use the same vcs that GitHub uses which is where the code is being stored (duh)
 ### Code editor:
 [Atom](https://atom.io/) - Atom was made by the makers of GitHub which is where the code is being stored (duh)
+
+Update: I switched from Atom to [Spring Tool Suite (STS)](https://spring.io/tools).  It originally seemed like a no brainer to use Atom but then I realized while coding that I missed a lot of what the Eclipse project had to offer from a coding standpoint.  Not to mention that git is incorporated into the IDE, it takes away from the argument that Atom works well with git.  Since STS is built on top of the Eclipse and there are some other Spring advantages to using STS I have decided to go ahead and switch editors
 ### Build Tool:
 [Gradle](https://gradle.org/) - This stock project will hopefully expand onto Android devices and Gradle is the official build tool for Android applications.
 ### Spring Projects
