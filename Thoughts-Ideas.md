@@ -2,4 +2,4 @@
 
 * When using the Actuator in Spring Boot applications, don't expose your Actuator endpoints to the outside world and set up a username and password to only allow access to authorized users.
 
-* Investigate the usage of YAML in the applications.properties file.
+* Investigate the usage of YAML in the applications.properties file.  You can use YAML and change the properties file to application.yaml file and as you start working with profiles and dealing with productionalizing an application.
